@@ -1,0 +1,9 @@
+
+.vscode/*
+.git/*
+src/*
+node_modules/*
+test-run.js
+test.md
+test_*.svg
+*.vsix

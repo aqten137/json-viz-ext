@@ -1,0 +1,18 @@
+
+.json-viz-light, .json-viz-dark {
+    display: none;
+}
+
+.vscode-light .json-viz-light {
+    display: block !important;
+}
+
+.vscode-dark .json-viz-dark,
+.vscode-high-contrast .json-viz-dark {
+    display: block !important;
+}
+
+.json-viz-container {
+    margin: 1em 0;
+    overflow-x: auto;
+}
